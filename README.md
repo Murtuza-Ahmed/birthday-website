@@ -1,29 +1,30 @@
-# Happy Birthday Nabeel 🎂
+# Birthday Surprise Website 🎂
 
-A birthday surprise website in the style of the Instagram reel — dark maroon theme,
-glowing red buttons, fairy lights, floating hearts, balloons and a Happy Birthday tune.
+An interactive birthday surprise website — dark maroon theme, glowing red buttons,
+fairy lights, floating hearts, balloons and a Happy Birthday tune.
 Plain HTML, CSS and JavaScript. No build step, no server needed.
 
 ## How it works
 
-1. **The Stage is Set...** — tap **TURN ON LIGHTS** (fairy lights appear, hearts start floating)
-2. **Music makes it better...** — tap **PLAY MUSIC** (plays the Happy Birthday tune, no audio file needed)
-3. Three steps — **Have a look at it, Nabeel!** → **Ready for your surprise?** → **Almost there...**
-4. **Message card** — "Happy Birthday, Nabeel!" with your message
+1. **The Stage is Set...** — tap **TURN ON LIGHTS** (fairy lights appear, hearts start floating, music starts playing by itself)
+2. **Music makes it better...** — the Happy Birthday tune plays on loop (tap STOP MUSIC to stop it)
+3. Three steps — **Have a look at it!** → **Ready for your surprise?** → **Almost there...**
+4. **Message card** — "Happy Birthday!" with a personal message
 5. **Moments in Time** — photo gallery (6 photos + memories collage)
 6. **Let the colors fly!** — first blow out the 5 candles on the cake (tap each flame),
    then tap **FLY BALLOONS** for balloons + confetti, then **Replay The Magic**
 
 Extras: tap any gallery photo to see it big, tap anywhere on the page for a little
-burst of hearts, and the headings shimmer. Music starts by itself after TURN ON
-LIGHTS and loops till the end (tap STOP MUSIC to stop it).
+burst of hearts, and the headings shimmer.
 
 Works on every screen — small phones, tablets and desktop (responsive layout).
 
 ## Files
 
 - `index.html` — the whole website (all CSS and JavaScript inside)
-- `images/` — Nabeel's photos (nabeel-1.jpg … nabeel-6.jpg) and the memories collage
+- `images/` — gallery photos and the memories collage
+
+To personalise it, change the name, message and photos in `index.html` and `images/`.
 
 ## Preview on your computer
 
