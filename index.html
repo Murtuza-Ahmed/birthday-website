@@ -231,13 +231,9 @@
     <div class="script shimmer">Let the colors fly!</div>
     <h1 class="prompt">Happy Birthday, Nabeel! 🎉</h1>
     <div class="cake-wrap">
-      <p class="small">Make a wish — tap each flame to blow it out!</p>
+      <p class="small">Make a wish — tap the flame to blow it out!</p>
       <div class="cake">
         <div class="candles">
-          <button class="flame" aria-label="Blow out candle">🔥</button>
-          <button class="flame" aria-label="Blow out candle">🔥</button>
-          <button class="flame" aria-label="Blow out candle">🔥</button>
-          <button class="flame" aria-label="Blow out candle">🔥</button>
           <button class="flame" aria-label="Blow out candle">🔥</button>
         </div>
         <div class="cake-emoji">🎂</div>
@@ -394,8 +390,8 @@
     location.reload();
   });
 
-  // ---------- Birthday cake: tap each flame to blow it out ----------
-  var candlesLit = 5;
+  // ---------- Birthday cake: tap the flame to blow it out ----------
+  var candlesLit = 1;
   document.querySelectorAll('.flame').forEach(function(flame){
     flame.addEventListener('click', function(){
       if (flame.classList.contains('out')) return;

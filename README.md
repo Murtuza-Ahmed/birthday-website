@@ -11,7 +11,7 @@ Plain HTML, CSS and JavaScript. No build step, no server needed.
 3. Three steps — **Have a look at it!** → **Ready for your surprise?** → **Almost there...**
 4. **Message card** — "Happy Birthday!" with a personal message
 5. **Moments in Time** — photo gallery (6 photos + memories collage)
-6. **Let the colors fly!** — first blow out the 5 candles on the cake (tap each flame),
+6. **Let the colors fly!** — first blow out the candle on the cake (tap the flame),
    then tap **FLY BALLOONS** for balloons + confetti, then **Replay The Magic**
 
 Extras: tap any gallery photo to see it big, tap anywhere on the page for a little
