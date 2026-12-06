@@ -12,7 +12,7 @@ Plain HTML, CSS and JavaScript. No build step, no server needed.
 4. **Message card** — "Happy Birthday!" with a personal message
 5. **Moments in Time** — photo gallery (6 photos + memories collage)
 6. **Let the colors fly!** — first blow out the candle on the cake (tap the flame),
-   then tap **FLY BALLOONS** for balloons + confetti, then **Replay The Magic**
+   then tap **FLY BALLOONS** for balloons, then **Replay The Magic**
 
 Extras: tap any gallery photo to see it big, tap anywhere on the page for a little
 burst of hearts, and the headings shimmer.

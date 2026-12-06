@@ -365,15 +365,14 @@
     }
   }
 
-  // ---------- Balloons + Confetti ----------
+  // ---------- Balloons ----------
   function flyBalloons(){
-    var emojis = ['🎈','🎈','🎈','🎉','🎊','✨'];
-    for (var i = 0; i < 26; i++){
+    for (var i = 0; i < 30; i++){
       (function(i){
         setTimeout(function(){
           var b = document.createElement('div');
           b.className = 'balloon';
-          b.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+          b.textContent = '🎈';
           b.style.left = (Math.random() * 92) + 'vw';
           b.style.fontSize = (34 + Math.random() * 30) + 'px';
           b.style.animationDuration = (4 + Math.random() * 3) + 's';
@@ -382,7 +381,6 @@
         }, i * 120);
       })(i);
     }
-    burstConfetti(70);
     document.getElementById('replay-btn').style.display = 'inline-block';
   }
   document.getElementById('balloons-btn').addEventListener('click', flyBalloons);
