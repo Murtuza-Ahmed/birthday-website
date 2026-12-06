@@ -1,13 +1,13 @@
 # Birthday Surprise Website 🎂
 
 An interactive birthday surprise website — dark maroon theme, glowing red buttons,
-fairy lights, floating hearts, balloons and a Happy Birthday tune.
+fairy lights, floating hearts, balloons and a soft music-box tune.
 Plain HTML, CSS and JavaScript. No build step, no server needed.
 
 ## How it works
 
 1. **The Stage is Set...** — tap **TURN ON LIGHTS** (fairy lights appear, hearts start floating, music starts playing by itself)
-2. **Music makes it better...** — the Happy Birthday tune plays on loop (tap STOP MUSIC to stop it)
+2. **Music makes it better...** — a soft music-box tune plays on loop (tap STOP MUSIC to stop it)
 3. Three steps — **Have a look at it!** → **Ready for your surprise?** → **Almost there...**
 4. **Message card** — "Happy Birthday!" with a personal message
 5. **Moments in Time** — photo gallery (6 photos + memories collage)
